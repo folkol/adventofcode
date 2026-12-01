@@ -1,0 +1,19 @@
+# Minimal Python dependencies to run the Manim animation in draw_shape.py
+# Install with: pip install -r requirements.txt
+
+# Core scientific stack used by draw_shape.py
+numpy>=1.23
+
+# Manim Community Edition (CE)
+manim>=0.18
+
+# Pillow is used by draw.py (static PNG helper)
+Pillow>=10
+
+# NOTE ABOUT PyAV (av)
+# This project does NOT require PyAV directly. If your environment tries to
+# build the 'av' package and fails with "pkg-config is required for building PyAV",
+# you likely have a global/transitive dependency pulling it in. Prefer avoiding
+# source builds of PyAV by using wheels or by removing that dependency.
+# If you absolutely need PyAV, install a wheel-only build e.g.:
+#   pip install --only-binary=:all: av==12.3.0
